@@ -3,7 +3,7 @@ import productsRouter  from './routes/products.routes.js';
 
 const app = express();
 
-const PORT = 3000;
+const PORT = 777;
 
 app.use(express.json());
 
